@@ -1,0 +1,195 @@
+{
+  "episode_id": "001",
+  "title": "양자역학을 선형대수로 직관화하기",
+  "target_runtime_seconds": 600,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "style": {
+    "background": "#0f172a",
+    "foreground": "#e5e7eb",
+    "accent": "#22d3ee",
+    "font": "Apple SD Gothic Neo"
+  },
+  "clips": [
+    {
+      "id": "c001",
+      "duration": 20,
+      "visual": "title_card",
+      "source": {"type": "placeholder", "query": "quantum mechanics linear algebra title"},
+      "motion": "slow_push",
+      "caption": "양자역학은 벡터의 언어입니다",
+      "narration": "양자역학이 이상하게 느껴지는 이유는, 우리가 아직 그 좌표계를 보지 못했기 때문입니다.",
+      "sfx": "soft_hit"
+    },
+    {
+      "id": "c002",
+      "duration": 35,
+      "visual": "documentary_broll",
+      "source": {"type": "stock_search", "query": "quantum computer laboratory close up"},
+      "motion": "slow_pan_right",
+      "caption": "중첩, 측정, 붕괴",
+      "narration": "중첩, 측정, 붕괴. 단어는 낯설지만, 그림은 생각보다 익숙합니다.",
+      "sfx": "low_riser"
+    },
+    {
+      "id": "c003",
+      "duration": 30,
+      "visual": "manim_insert",
+      "source": {"type": "manim", "asset_id": "manim_intro"},
+      "motion": "none",
+      "caption": "상태 = 벡터",
+      "narration": "첫 번째 번역입니다. 양자 상태는 벡터입니다.",
+      "sfx": "click"
+    },
+    {
+      "id": "c004",
+      "duration": 40,
+      "visual": "basis_diagram",
+      "source": {"type": "placeholder", "query": "basis vectors coordinate plane"},
+      "motion": "slow_push",
+      "caption": "|0>와 |1>는 기준축입니다",
+      "narration": "큐비트의 두 기준 상태를 좌표축처럼 놓으면, 어려운 기호가 위치 정보로 바뀝니다.",
+      "sfx": "none"
+    },
+    {
+      "id": "c005",
+      "duration": 35,
+      "visual": "broll_plus_overlay",
+      "source": {"type": "stock_search", "query": "abstract vector grid matrix"},
+      "motion": "ken_burns_in",
+      "caption": "중첩 = 선형결합",
+      "narration": "중첩은 둘 중 하나를 고르지 못한 흐릿함이 아니라, 기준벡터들의 선형결합입니다.",
+      "sfx": "soft_whoosh"
+    },
+    {
+      "id": "c006",
+      "duration": 35,
+      "visual": "manim_insert",
+      "source": {"type": "manim", "asset_id": "manim_intro"},
+      "motion": "none",
+      "caption": "|psi> = alpha|0> + beta|1>",
+      "narration": "알파와 베타는 상태벡터의 좌표이고, 양자역학에서는 확률 진폭이라고 부릅니다.",
+      "sfx": "click"
+    },
+    {
+      "id": "c007",
+      "duration": 30,
+      "visual": "analogy_card",
+      "source": {"type": "placeholder", "query": "vector components visual analogy"},
+      "motion": "slow_pan_left",
+      "caption": "좌표를 알면 방향이 보입니다",
+      "narration": "벡터의 좌표를 보면 화살표가 어느 쪽을 향하는지 알 수 있습니다.",
+      "sfx": "none"
+    },
+    {
+      "id": "c008",
+      "duration": 35,
+      "visual": "probability_chart",
+      "source": {"type": "placeholder", "query": "probability bars educational"},
+      "motion": "slow_push",
+      "caption": "확률은 좌표 길이의 제곱",
+      "narration": "측정 확률은 좌표 자체가 아니라 좌표의 길이를 제곱해서 얻습니다.",
+      "sfx": "tick"
+    },
+    {
+      "id": "c009",
+      "duration": 30,
+      "visual": "document_overlay",
+      "source": {"type": "source_needed", "query": "quantum measurement educational figure"},
+      "motion": "ken_burns_out",
+      "caption": "자료 컷: 측정의 의미",
+      "narration": "여기서 중요한 건, 확률이 대충 붙는 장식이 아니라 상태벡터에서 계산된다는 점입니다.",
+      "sfx": "paper_slide"
+    },
+    {
+      "id": "c010",
+      "duration": 40,
+      "visual": "matrix_transform",
+      "source": {"type": "placeholder", "query": "matrix transformation animation"},
+      "motion": "slow_push",
+      "caption": "게이트 = 행렬",
+      "narration": "양자 게이트는 마법 상자가 아닙니다. 벡터를 다른 벡터로 보내는 행렬입니다.",
+      "sfx": "soft_hit"
+    },
+    {
+      "id": "c011",
+      "duration": 35,
+      "visual": "manim_insert",
+      "source": {"type": "manim", "asset_id": "manim_intro"},
+      "motion": "none",
+      "caption": "Hadamard: 축에서 대각선으로",
+      "narration": "Hadamard 게이트는 |0>를 |0>와 |1>가 반반 섞인 대각선 상태로 보냅니다.",
+      "sfx": "click"
+    },
+    {
+      "id": "c012",
+      "duration": 30,
+      "visual": "broll_plus_overlay",
+      "source": {"type": "stock_search", "query": "quantum circuit chip close up"},
+      "motion": "slow_pan_right",
+      "caption": "계산은 벡터를 움직이는 일",
+      "narration": "그래서 양자컴퓨터의 계산은 상태벡터를 조심스럽게 움직이는 과정입니다.",
+      "sfx": "low_pulse"
+    },
+    {
+      "id": "c013",
+      "duration": 35,
+      "visual": "projection_analogy",
+      "source": {"type": "placeholder", "query": "shadow projection vector analogy"},
+      "motion": "slow_push",
+      "caption": "측정 = 투영",
+      "narration": "측정은 벡터를 어떤 기준으로 바라보고, 그 기준축 중 하나의 결과를 얻는 과정입니다.",
+      "sfx": "soft_whoosh"
+    },
+    {
+      "id": "c014",
+      "duration": 35,
+      "visual": "caveat_card",
+      "source": {"type": "placeholder", "query": "operator eigenvector caveat"},
+      "motion": "none",
+      "caption": "엄밀히는 연산자와 고유벡터",
+      "narration": "물론 엄밀한 수학은 연산자와 고유벡터로 말합니다. 하지만 첫 직관은 투영이면 충분합니다.",
+      "sfx": "none"
+    },
+    {
+      "id": "c015",
+      "duration": 35,
+      "visual": "summary_table",
+      "source": {"type": "placeholder", "query": "quantum linear algebra translation table"},
+      "motion": "slow_push",
+      "caption": "상태, 중첩, 확률, 게이트, 측정",
+      "narration": "이제 양자역학의 기본 단어가 선형대수의 단어로 번역됩니다.",
+      "sfx": "click"
+    },
+    {
+      "id": "c016",
+      "duration": 30,
+      "visual": "generated_animation",
+      "source": {"type": "generated", "query": "wave interference abstract educational"},
+      "motion": "slow_pan_left",
+      "caption": "다음 질문: 간섭은 어디서 올까?",
+      "narration": "그런데 아직 보이지 않는 방향이 하나 남아 있습니다. 바로 복소수의 위상입니다.",
+      "sfx": "low_riser"
+    },
+    {
+      "id": "c017",
+      "duration": 35,
+      "visual": "next_episode_teaser",
+      "source": {"type": "stock_search", "query": "double slit experiment interference pattern"},
+      "motion": "ken_burns_in",
+      "caption": "복소수 위상 -> 간섭",
+      "narration": "다음 영상에서는 이 위상이 어떻게 빛의 밝고 어두운 무늬를 만드는지 보겠습니다.",
+      "sfx": "soft_whoosh"
+    },
+    {
+      "id": "c018",
+      "duration": 35,
+      "visual": "end_card",
+      "source": {"type": "placeholder", "query": "end card science explainer"},
+      "motion": "none",
+      "caption": "상태는 벡터, 변화는 행렬, 측정은 투영",
+      "narration": "오늘 기억할 문장은 하나입니다. 양자역학은 선형대수 위에서 움직입니다.",
+      "sfx": "soft_hit"
+    }
+  ]
+}

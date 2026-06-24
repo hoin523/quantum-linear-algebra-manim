@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-linear-algebra-manim"
+version = "0.1.0"
+description = "Manim videos that explain math and science ideas visually, starting with quantum mechanics as linear algebra."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "hoin523" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "Pillow>=9.1",
+  "ruff>=0.8.0"
+]
+render = [
+  "importlib-metadata>=3.6; python_version < '3.10'",
+  "manim>=0.19.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

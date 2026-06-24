@@ -1,0 +1,20 @@
+{
+  "episodes": [
+    {
+      "id": "001",
+      "slug": "quantum-linear-algebra",
+      "title": "양자역학을 선형대수로 직관화하기",
+      "status": "draft",
+      "target_runtime_seconds": 600,
+      "scene": "QuantumLinearAlgebraIntro",
+      "scene_file": "videos/001_quantum_linear_algebra/scene.py",
+      "script_file": "videos/001_quantum_linear_algebra/script.md",
+      "shotlist_file": "videos/001_quantum_linear_algebra/shotlist.json",
+      "edit_plan_file": "videos/001_quantum_linear_algebra/edit_plan.json",
+      "asset_manifest_file": "videos/001_quantum_linear_algebra/assets.csv",
+      "youtube_url": "",
+      "render_command": "manim -pqh videos/001_quantum_linear_algebra/scene.py QuantumLinearAlgebraIntro",
+      "rough_cut_command": "python scripts/build_rough_cut.py 001 --output exports/001_rough_cut.mp4"
+    }
+  ]
+}

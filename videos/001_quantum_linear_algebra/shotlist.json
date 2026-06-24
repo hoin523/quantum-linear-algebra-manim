@@ -1,0 +1,78 @@
+{
+  "episode_id": "001",
+  "title": "양자역학을 선형대수로 직관화하기",
+  "target_runtime_seconds": 600,
+  "structure": [
+    {
+      "beat": "hook",
+      "time_range": "00:00-01:00",
+      "purpose": "양자역학의 난해함을 인정하고, 선형대수라는 관점을 제안한다.",
+      "search_queries": [
+        "quantum computer laboratory close up",
+        "abstract matrix animation",
+        "physicist chalkboard quantum mechanics"
+      ],
+      "visual_notes": "빠른 몽타주 후 제목 카드. 아직 자산이 없으면 placeholder 사용."
+    },
+    {
+      "beat": "basis_vectors",
+      "time_range": "01:00-02:10",
+      "purpose": "|0>, |1>를 좌표축으로 소개한다.",
+      "search_queries": [
+        "linear algebra basis vectors diagram",
+        "coordinate plane vector educational"
+      ],
+      "visual_notes": "Manim 기준벡터 장면과 간단한 좌표계."
+    },
+    {
+      "beat": "superposition",
+      "time_range": "02:10-03:30",
+      "purpose": "중첩을 신비한 상태가 아니라 선형결합으로 보여준다.",
+      "search_queries": [
+        "wave superposition water waves",
+        "vector addition animation"
+      ],
+      "visual_notes": "실제 파동 B-roll + Manim 화살표."
+    },
+    {
+      "beat": "measurement_probability",
+      "time_range": "03:30-05:00",
+      "purpose": "확률 진폭과 측정 확률의 관계를 설명한다.",
+      "search_queries": [
+        "probability histogram animation",
+        "quantum measurement illustration"
+      ],
+      "visual_notes": "확률 막대, 주사위/룰렛 비유는 과하면 피한다."
+    },
+    {
+      "beat": "gate_matrix",
+      "time_range": "05:00-06:50",
+      "purpose": "Hadamard 게이트를 행렬 변환으로 보여준다.",
+      "search_queries": [
+        "quantum gate circuit close up",
+        "matrix transformation vector animation"
+      ],
+      "visual_notes": "Manim 게이트 장면이 핵심."
+    },
+    {
+      "beat": "measurement_projection",
+      "time_range": "06:50-08:20",
+      "purpose": "측정을 투영 intuition으로 잡는다.",
+      "search_queries": [
+        "projection shadow vector educational",
+        "scientific measurement instrument close up"
+      ],
+      "visual_notes": "그림자/투영 비유를 짧게 쓰고 엄밀성 caveat를 넣는다."
+    },
+    {
+      "beat": "summary_and_next",
+      "time_range": "08:20-10:00",
+      "purpose": "양자역학-선형대수 번역표로 정리하고 다음 영상의 간섭으로 연결한다.",
+      "search_queries": [
+        "wave interference pattern",
+        "double slit experiment illustration"
+      ],
+      "visual_notes": "번역표 + 다음 편 떡밥."
+    }
+  ]
+}

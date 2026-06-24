@@ -1,0 +1,6 @@
+asset_id,filename,source_url,license,credit,usage,notes
+manim_intro,media/videos/scene/480p15/QuantumLinearAlgebraIntro.mp4,generated,original,hoin523,core_explainer,Render with scripts/render_episode.py
+bg_quantum_lab,,stock_search,,,"b_roll","Search: quantum computer laboratory close up"
+bg_linear_algebra,,stock_search,,,"b_roll","Search: abstract vectors grid matrix"
+paper_quantum_illustration,,source_needed,,,"document","Use only licensed or public-domain educational figures"
+wave_interference,,generated,original,hoin523,animation,Can be made with Manim in episode 002
