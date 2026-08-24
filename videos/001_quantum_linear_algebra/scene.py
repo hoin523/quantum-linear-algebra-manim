@@ -48,7 +48,7 @@ CYAN = "#22d3ee"
 PINK = "#fb7185"
 GREEN = "#34d399"
 
-
+# 테스트 입니다
 class QuantumLinearAlgebraIntro(Scene):
     def construct(self):
         self.camera.background_color = BG
